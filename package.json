@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-user-registration-api",
+  "version": "1.0.0",
+  "description": "E-commerce user registration API with PostgreSQL integration tests and GitHub Actions CI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
